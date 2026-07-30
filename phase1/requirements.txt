@@ -1,0 +1,32 @@
+# ==========================================
+# Hybrid RAG-Graph Recommender Requirements
+# ==========================================
+
+# --- Phase 1: Database & Knowledge Graph ---
+SQLAlchemy>=2.0.0
+# psycopg3 is the natively supported, faster driver for SQLAlchemy 2.0+
+psycopg[binary]>=3.1.0 
+pandas>=2.0.0
+
+# --- Phase 2: Vector Search & Retrieval ---
+# faiss-cpu is the correct version for Apple Silicon (macOS-arm64)
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+
+# --- Phase 3 & 5: Deep Learning & GANs ---
+# PyTorch for Mac automatically includes MPS (Metal) hardware acceleration
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+accelerate>=0.21.0
+scikit-learn>=1.3.0
+
+# --- Phase 4: Microservice API ---
+fastapi>=0.103.0
+pydantic>=2.3.0
+uvicorn>=0.23.2
+
+# --- Utilities & Benchmarking ---
+tqdm>=4.66.1
+matplotlib>=3.7.2
+numpy>=1.24.3

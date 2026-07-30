@@ -1,0 +1,19 @@
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# Datasets and generated indices
+assets/*.json
+assets/*.pkl
+assets/*.index
+
+# Logs
+logs/
+
+# Model weights and checkpoints
+models/
+*.safetensors
+*.bin
+
+# Virtual Environment (from your earlier prompt)
+flutter_env/
